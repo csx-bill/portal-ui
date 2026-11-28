@@ -86,20 +86,21 @@ export async function sendMediaToChat(params: {
     content: '正在换取企微素材…',
     duration: 0,
   });
-  let mediaId = '';
+  let mediaId: string;
   try {
     const res = await createTmpMedia({ corpId, filename, mediaType, url });
     mediaId = res.mediaId;
+    if (!mediaId) {
+      loading();
+      message.error('未获取到 media_id');
+      return false;
+    }
   } catch {
     loading();
     message.error('素材上传企微失败');
     return false;
   }
   loading();
-  if (!mediaId) {
-    message.error('未获取到 media_id');
-    return false;
-  }
   try {
     await wecomSendChatMessage({
       msgtype: mediaType,

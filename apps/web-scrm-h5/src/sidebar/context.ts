@@ -66,7 +66,7 @@ function currentTokenHead(): string {
  * （router.push 不带 query）和页面刷新后上下文不丢。
  */
 export function applyContextFromQuery(query: Record<string, any>) {
-  let cached: Partial<SidebarContextState & { tokenHead?: string }> = {};
+  let cached: Partial<SidebarContextState & { tokenHead?: string }>;
   try {
     cached =
       JSON.parse(sessionStorage.getItem(CONTEXT_STORAGE_KEY) ?? 'null') ?? {};

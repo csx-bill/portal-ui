@@ -110,7 +110,7 @@ async function registerWecomAgent(corpId: string): Promise<void> {
 }
 
 /** 统一解析 ww 调用结果（失败时 errMsg 含 fail，抛错） */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
+// oxlint-disable-next-line no-explicit-any
 function assertOk(res: any): any {
   const errMsg = res?.errMsg ?? '';
   if (errMsg.includes(':fail')) {
