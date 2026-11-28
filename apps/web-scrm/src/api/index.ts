@@ -9,6 +9,7 @@ export * from './inheritance';
 export * from './intercept';
 export * from './mass';
 export * from './moment';
+export * from './script';
 export * from './system-dict';
 export * from './tag';
 export * from './user-binding';
