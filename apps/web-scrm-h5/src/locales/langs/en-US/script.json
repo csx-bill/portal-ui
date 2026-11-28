@@ -1,0 +1,19 @@
+{
+  "allGroups": "All",
+  "title": "Scripts",
+  "copyAll": "Copy all text",
+  "copyFail": "Copy failed",
+  "copied": "Copied",
+  "loadMore": "Load more",
+  "loading": "Loading...",
+  "noData": "No scripts",
+  "noMore": "No more",
+  "searchPlaceholder": "Search title or content",
+  "corpPlaceholder": "Select corp",
+  "previewLink": "Link",
+  "typeText": "Text",
+  "typeImage": "Image",
+  "typeVideo": "Video",
+  "typeLink": "Link",
+  "typeMiniprogram": "Mini program"
+}

@@ -1,0 +1,19 @@
+{
+  "allGroups": "全部",
+  "title": "话术库",
+  "copyAll": "复制全部文本",
+  "copyFail": "复制失败",
+  "copied": "已复制",
+  "loadMore": "加载更多",
+  "loading": "加载中...",
+  "noData": "暂无话术",
+  "noMore": "没有更多了",
+  "searchPlaceholder": "搜索标题或内容",
+  "corpPlaceholder": "选择企业",
+  "previewLink": "链接",
+  "typeText": "文本",
+  "typeImage": "图片",
+  "typeVideo": "视频",
+  "typeLink": "链接",
+  "typeMiniprogram": "小程序"
+}

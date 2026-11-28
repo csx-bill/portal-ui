@@ -1,0 +1,24 @@
+{
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "codeLogin": "Code Login",
+    "qrcodeLogin": "Qr Code Login",
+    "forgetPassword": "Forget Password",
+    "profile": "Profile"
+  },
+  "customer": {
+    "title": "Customers"
+  },
+  "dashboard": {
+    "title": "Home",
+    "analytics": "Analytics",
+    "workspace": "Workspace"
+  },
+  "material": {
+    "title": "Materials"
+  },
+  "mine": {
+    "title": "Mine"
+  }
+}
