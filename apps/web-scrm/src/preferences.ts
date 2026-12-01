@@ -14,5 +14,8 @@ export const overridesPreferences = defineOverridesPreferences({
     accessMode: 'mixed',
     name: import.meta.env.VITE_APP_TITLE,
   },
+  theme: {
+    mode: 'light',
+  },
   copyright: appCopyrightPreferences,
 });
