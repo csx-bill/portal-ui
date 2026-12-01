@@ -1,0 +1,14 @@
+{
+  "copyright": "通用管理后台脚手架",
+  "feature1Desc": "登录鉴权、动态菜单、按钮权限、多租户开箱即用",
+  "feature1Title": "基础能力内置",
+  "feature2Desc": "系统管理页面由 system-common 远程模块提供，宿主零维护",
+  "feature2Title": "公共模块共享",
+  "feature3Desc": "Vue 3 + Vite + TypeScript + Tailwind CSS v4，pnpm + Turborepo monorepo",
+  "feature3Title": "现代技术栈",
+  "panelSubtitle": "基于 Vue Vben Admin 5.x 与模块联邦的通用宿主脚手架",
+  "panelTitle": "Portal 通用管理后台",
+  "signIn": "登 录",
+  "welcomeSubtitle": "通用管理后台脚手架",
+  "welcomeTitle": "欢迎登录"
+}

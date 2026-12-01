@@ -1,0 +1,17 @@
+{
+  "guide": {
+    "api": "API",
+    "apiDesc": "Wrap module APIs on top of src/api/request.ts and export them from src/api/index.ts",
+    "locale": "Locales",
+    "localeDesc": "Keep zh-CN / en-US in sync; keys look like <module>.title",
+    "route": "Routes",
+    "routeDesc": "With backend menu mode, routes come from /system/menu/my-tree; just keep the views",
+    "view": "Views",
+    "viewDesc": "index.vue + data.ts (columns / form schema) + modules/ (drawers, modals)"
+  },
+  "guideTitle": "Adding a business page",
+  "remoteHint": "System pages (users / roles / menus / dicts / files / profile, etc.) are provided by the system-common remote module and need no work in the host. Wire them via backend menu component \"/system_common/<PageName>\" or a local route using loadRemotePage('<PageName>').",
+  "stack": "Vue 3,TypeScript,Vite,Tailwind CSS v4,antdv-next,vxe-table,Pinia,Module Federation,Turborepo",
+  "stackTitle": "Built in",
+  "welcomeDesc": "A clean generic host scaffold: auth, dynamic menus, multi-tenancy and the system-common remote module are wired up and ready for business pages."
+}

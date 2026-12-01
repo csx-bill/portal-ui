@@ -1,0 +1,14 @@
+{
+  "copyright": "Generic Admin Scaffold",
+  "feature1Desc": "Auth, dynamic menus, button permissions and multi-tenancy out of the box",
+  "feature1Title": "Essentials Built In",
+  "feature2Desc": "System pages come from the system-common remote module; zero work in the host",
+  "feature2Title": "Shared Common Module",
+  "feature3Desc": "Vue 3 + Vite + TypeScript + Tailwind CSS v4, pnpm + Turborepo monorepo",
+  "feature3Title": "Modern Stack",
+  "panelSubtitle": "A generic host scaffold built on Vue Vben Admin 5.x and Module Federation",
+  "panelTitle": "Portal Admin",
+  "signIn": "Sign In",
+  "welcomeSubtitle": "Generic admin scaffold",
+  "welcomeTitle": "Welcome Back"
+}

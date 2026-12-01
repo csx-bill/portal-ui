@@ -1,0 +1,17 @@
+{
+  "guide": {
+    "api": "接口封装",
+    "apiDesc": "基于 src/api/request.ts 封装模块接口，并在 src/api/index.ts 追加导出",
+    "locale": "多语言文案",
+    "localeDesc": "zh-CN / en-US 双语同步，键名形如 <module>.title",
+    "route": "路由注册",
+    "routeDesc": "后端菜单模式由 /system/menu/my-tree 下发，前端只需维护页面",
+    "view": "页面视图",
+    "viewDesc": "index.vue + data.ts（列定义 / 表单 schema）+ modules/（抽屉、弹窗）"
+  },
+  "guideTitle": "新建业务页面速查",
+  "remoteHint": "系统管理类页面（用户 / 角色 / 菜单 / 字典 / 文件 / 个人中心等）由 system-common 远程模块提供，宿主零维护；通过后端菜单 component 配置 /system_common/<PageName> 或本地路由 loadRemotePage('<PageName>') 接入。",
+  "stack": "Vue 3,TypeScript,Vite,Tailwind CSS v4,antdv-next,vxe-table,Pinia,模块联邦,Turborepo",
+  "stackTitle": "脚手架内置能力",
+  "welcomeDesc": "干净的通用宿主脚手架：已接入登录鉴权、动态菜单、多租户与 system-common 远程模块，可直接在此之上开发业务页面。"
+}
